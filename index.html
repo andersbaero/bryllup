@@ -9,11 +9,11 @@
   <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#454f33">
 
-  <!-- Velger versjon (enkel / par) før siden tegnes, så det ikke blinker -->
-  <script>
-    document.documentElement.dataset.mode =
-      new URLSearchParams(location.search).get('invitasjon') === 'par' ? 'par' : 'enkel';
-  </script>
+  <!-- Sikkerhet: siden får bare kjøre sine egne skript, og bare sende data til Google-arket -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https://script.google.com https://script.googleusercontent.com; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+
+  <script src="mode.js"></script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,7 +24,7 @@
 <body>
 
   <!-- Ornamenter og ikoner, gjenbrukt rundt på siden -->
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <svg class="sprite" width="0" height="0" aria-hidden="true">
     <symbol id="ornament" viewBox="0 0 240 40">
       <g fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round">
         <path d="M18 30 H100 M140 30 H222"/>

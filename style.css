@@ -42,6 +42,8 @@ body {
 
 [hidden] { display: none !important; }
 
+.sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
+
 p { margin: 0 0 0.8em; text-wrap: balance; }
 a { color: inherit; }
 

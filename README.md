@@ -14,6 +14,7 @@ Answers go into a private Google Sheet, one row per guest.
 | File | What it is |
 |---|---|
 | `index.html` | All the text on the page (program, dress code, wish list text) |
+| `mode.js` | Picks the single or couple version from the link |
 | `style.css` | Colours, fonts, layout |
 | `app.js` | Form logic (you shouldn't need to touch this) |
 | `config.js` | **The only file you need to edit:** Google Sheet address and wish list link |
@@ -48,7 +49,7 @@ Answers go into a private Google Sheet, one row per guest.
 
 1. Create a free account at [github.com](https://github.com) if you don't have one.
 2. Click **+ → New repository**. Name it e.g. `bryllup`, choose **Public**, then create.
-3. Click **uploading an existing file** and drag in `index.html`, `style.css`, `app.js`, `config.js`
+3. Click **uploading an existing file** and drag in `index.html`, `mode.js`, `style.css`, `app.js`, `config.js`
    (and the rest if you want). Click **Commit changes**.
 4. Go to **Settings → Pages**. Under "Branch" choose **main** and **/ (root)**, then **Save**.
 5. After a minute or two the page is live at `https://<username>.github.io/bryllup/`.
@@ -66,6 +67,20 @@ answers are only in your Google Sheet. The page also tells Google not to show it
 
 Once the links are working, generate two QR codes, one for each link. Print a small text next to
 them too (e.g. "Svar her"), and test-scan the print before ordering all the invitations.
+
+## Security
+
+- **The page** only runs its own scripts and can only send data to Google (a Content Security
+  Policy in `index.html`). What guests type is never inserted into the page as code.
+- **The script** (`@OnlyCurrentDoc`) can only access this one sheet, not the rest of your Drive.
+  It can only *add* rows: nobody can read, change or delete answers through the link.
+- **Formulas:** everything guests type is stored as plain text, so nobody can put a formula in the sheet.
+- **Spam:** limits on text length, at most 2 guests per answer, 30 answers per 10 minutes and
+  1000 rows in total. A hidden field catches simple bots.
+- **What it can't stop:** someone who finds the link can still send fake answers (within the
+  limits). Keep an eye out for names you don't recognise.
+- Turn on **2-step verification** on both your Google and GitHub accounts. That's the most
+  important protection of all.
 
 ## Useful formulas in the sheet
 
