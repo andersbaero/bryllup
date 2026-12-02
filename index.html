@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="no">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marianne &amp; Anders · 3. juli 2027</title>
+  <meta name="description" content="Svar på invitasjonen til bryllupet til Marianne og Anders.">
+  <!-- Holder siden utenfor Google-søk -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#454f33">
+
+  <!-- Velger versjon (enkel / par) før siden tegnes, så det ikke blinker -->
+  <script>
+    document.documentElement.dataset.mode =
+      new URLSearchParams(location.search).get('invitasjon') === 'par' ? 'par' : 'enkel';
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Parisienne&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-10 -10 20 20'%3E%3Cg fill='none' stroke='%2356623f' stroke-width='1.6'%3E%3Ccircle cx='0' cy='-4.5' r='3.2'/%3E%3Ccircle cx='4.5' cy='0' r='3.2'/%3E%3Ccircle cx='0' cy='4.5' r='3.2'/%3E%3Ccircle cx='-4.5' cy='0' r='3.2'/%3E%3C/g%3E%3C/svg%3E">
+</head>
+<body>
+
+  <!-- Ornamenter og ikoner, gjenbrukt rundt på siden -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="ornament" viewBox="0 0 240 40">
+      <g fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round">
+        <path d="M18 30 H100 M140 30 H222"/>
+        <path d="M120 30 V13 M120 30 L126 15.2 M120 30 L114 15.2 M120 30 L130.4 19.2 M120 30 L109.6 19.2 M120 30 L131.9 24.7 M120 30 L108.1 24.7"/>
+      </g>
+      <g fill="currentColor">
+        <circle cx="120" cy="12" r="1.6"/>
+        <circle cx="126.4" cy="14.3" r="1.5"/><circle cx="113.6" cy="14.3" r="1.5"/>
+        <circle cx="131.1" cy="18.5" r="1.4"/><circle cx="108.9" cy="18.5" r="1.4"/>
+        <circle cx="132.8" cy="24.3" r="1.3"/><circle cx="107.2" cy="24.3" r="1.3"/>
+        <path d="M120 30 q-7 -3 -13 2 q7 3 13 -2 z"/>
+        <path d="M120 30 q7 -3 13 2 q-7 3 -13 -2 z"/>
+        <path d="M14 30 l4 -3 l4 3 l-4 3 z"/>
+        <path d="M218 30 l4 -3 l4 3 l-4 3 z"/>
+      </g>
+    </symbol>
+
+    <symbol id="flower" viewBox="-10 -10 20 20">
+      <g fill="none" stroke="currentColor" stroke-width="1">
+        <circle cx="0" cy="-4.5" r="3.1"/><circle cx="4.5" cy="0" r="3.1"/>
+        <circle cx="0" cy="4.5" r="3.1"/><circle cx="-4.5" cy="0" r="3.1"/>
+      </g>
+      <circle cx="0" cy="0" r="1.2" fill="currentColor"/>
+    </symbol>
+
+    <symbol id="ico-rings" viewBox="0 0 64 64">
+      <g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="25" cy="39" r="13"/>
+        <circle cx="39" cy="39" r="13"/>
+        <path d="M35 21 l4 -5 l4 5 l-4 5 z M35 21 h8"/>
+        <path d="M47 12 l3 -3 M49 18 h4 M31 12 l-2 -3"/>
+      </g>
+    </symbol>
+
+    <symbol id="ico-glasses" viewBox="0 0 64 64">
+      <g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+        <g transform="translate(27 16) rotate(16)">
+          <path d="M-6 0 L-4.5 17 Q0 21 4.5 17 L6 0 Z M-5.4 7 H5.4 M0 20 V34 M-6 34 H6"/>
+        </g>
+        <g transform="translate(37 16) rotate(-16)">
+          <path d="M-6 0 L-4.5 17 Q0 21 4.5 17 L6 0 Z M-5.4 7 H5.4 M0 20 V34 M-6 34 H6"/>
+        </g>
+        <path d="M32 10 V5 M27 11 l-2 -4 M37 11 l2 -4"/>
+      </g>
+    </symbol>
+
+    <symbol id="ico-hanger" viewBox="0 0 64 64">
+      <g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M28 18 a4 4 0 1 1 4 4 v4 L10 42 h44 L32 26"/>
+      </g>
+    </symbol>
+
+    <symbol id="ico-gift" viewBox="0 0 64 64">
+      <g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="16" y="29" width="32" height="23"/>
+        <rect x="13" y="22" width="38" height="7"/>
+        <path d="M32 22 V52"/>
+        <path d="M32 22 C26 12 16 15 22 22 M32 22 C38 12 48 15 42 22"/>
+      </g>
+    </symbol>
+  </svg>
+
+  <main class="page">
+
+    <!-- ============ INVITASJON ============ -->
+    <header class="hero">
+      <div class="frame">
+        <svg class="corner tl" aria-hidden="true"><use href="#flower"/></svg>
+        <svg class="corner tr" aria-hidden="true"><use href="#flower"/></svg>
+        <svg class="corner bl" aria-hidden="true"><use href="#flower"/></svg>
+        <svg class="corner br" aria-hidden="true"><use href="#flower"/></svg>
+
+        <p class="greeting">
+          <span data-only="enkel">Kjære deg</span>
+          <span data-only="par">Kjære dere</span>
+        </p>
+        <p class="lead">
+          Vi har gleden av å invitere
+          <span data-only="enkel">deg</span><span data-only="par">dere</span>
+          til vårt bryllup
+        </p>
+
+        <h1 class="names">
+          <span>Marianne</span>
+          <span class="amp">&amp;</span>
+          <span>Anders</span>
+        </h1>
+
+        <p class="date">Lørdag 3. juli 2027</p>
+        <svg class="ornament" aria-hidden="true"><use href="#ornament"/></svg>
+        <p class="place">Borgestad kirke &nbsp;·&nbsp; Seivall</p>
+
+        <a class="btn" href="#svar">Svar på invitasjonen</a>
+        <span class="btn-note">innen 3. mai 2027</span>
+      </div>
+    </header>
+
+    <!-- ============ PROGRAM ============ -->
+    <section class="section" id="dagen">
+      <p class="eyebrow">Lørdag 3. juli</p>
+      <h2 class="script">Dagen</h2>
+
+      <ol class="timeline">
+        <li>
+          <svg class="icon" aria-hidden="true"><use href="#ico-rings"/></svg>
+          <p class="time">14:30</p>
+          <h3>Vielse</h3>
+          <p class="venue">Borgestad kirke</p>
+          <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Borgestad+kirke" target="_blank" rel="noopener">Vis i kart</a>
+        </li>
+        <li>
+          <svg class="icon" aria-hidden="true"><use href="#ico-glasses"/></svg>
+          <p class="time">Etter vielsen</p>
+          <h3>Middag og fest</h3>
+          <p class="venue">Seivall</p>
+          <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Seivall" target="_blank" rel="noopener">Vis i kart</a>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ ANTREKK + ØNSKELISTE ============ -->
+    <section class="section alt">
+      <div class="duo">
+        <div id="antrekk">
+          <svg class="icon" aria-hidden="true"><use href="#ico-hanger"/></svg>
+          <h2 class="script">Antrekk</h2>
+          <p class="dress">Pent</p>
+        </div>
+
+        <div id="onskeliste">
+          <svg class="icon" aria-hidden="true"><use href="#ico-gift"/></svg>
+          <h2 class="script">Ønskeliste</h2>
+          <p class="small">
+            Den største gaven er at
+            <span data-only="enkel">du kommer!</span><span data-only="par">dere kommer!</span>
+            Har <span data-only="enkel">du</span><span data-only="par">dere</span> lyst til å gi noe,
+            finner <span data-only="enkel">du</span><span data-only="par">dere</span> ønskelisten vår her.
+          </p>
+          <!-- Lenken settes i config.js -->
+          <a class="btn btn-outline" id="registry-link" target="_blank" rel="noopener">Se ønskelisten</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="stripes" aria-hidden="true"></div>
+
+    <!-- ============ SVAR (RSVP) ============ -->
+    <section class="rsvp" id="svar">
+      <div class="rsvp-head">
+        <p class="eyebrow">Svar innen 3. mai 2027</p>
+        <h2 class="script">Kommer <span data-only="enkel">du</span><span data-only="par">dere</span>?</h2>
+        <p class="rsvp-intro">
+          <span data-only="enkel">Vi håper du kan komme! Gi oss beskjed her.</span>
+          <span data-only="par">Vi håper dere kan komme! Én av dere kan gjerne svare for begge.</span>
+        </p>
+      </div>
+
+      <form id="rsvp-form" autocomplete="on">
+        <div id="guests"></div>
+
+        <div class="field">
+          <label for="hilsen">Hilsen til brudeparet <span class="optional">(valgfritt)</span></label>
+          <textarea id="hilsen" name="hilsen" rows="3" maxlength="1000"></textarea>
+        </div>
+
+        <!-- Felle for spam-roboter. Mennesker ser ikke dette feltet. -->
+        <div class="hp" aria-hidden="true">
+          <label for="website">Ikke fyll ut dette feltet</label>
+          <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+        </div>
+
+        <button class="submit" type="submit">Send svar</button>
+        <p class="status" id="status" role="status" aria-live="polite"></p>
+      </form>
+
+      <div class="thanks" id="thanks" hidden tabindex="-1">
+        <h3 id="thanks-title"></h3>
+        <p id="thanks-text"></p>
+        <ul class="summary" id="summary"></ul>
+        <p class="small">
+          Må <span data-only="enkel">du</span><span data-only="par">dere</span> endre noe?
+          <button type="button" class="link-btn" id="again">Send et nytt svar</button><br>
+          <span class="optional">Det siste svaret er det som gjelder.</span>
+        </p>
+        <p class="demo-note" id="demo-note" hidden>Demomodus: svaret ble ikke lagret, fordi Google-arket ikke er koblet til ennå.</p>
+      </div>
+    </section>
+
+    <!-- ============ BUNN ============ -->
+    <footer class="footer">
+      <svg class="ornament" aria-hidden="true"><use href="#ornament"/></svg>
+      <p class="footer-script">Vi gleder oss!</p>
+      <p class="footer-names">Marianne &amp; Anders</p>
+    </footer>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
