@@ -238,7 +238,8 @@ a:focus-visible, button:focus-visible {
   margin: 6px 0 6px;
 }
 
-.venue { font-size: 22px; font-style: italic; margin: 0 0 6px; }
+.venue { font-size: 22px; font-style: italic; margin: 0 0 2px; }
+.address { font-size: 17px; color: var(--muted); margin: 0 0 8px; }
 
 .map-link {
   font-size: 14px;
